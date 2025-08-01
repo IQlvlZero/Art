@@ -1,0 +1,19 @@
+{
+  "format": "particle",
+  "title": "Art",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Art i work on, yes ART! on the PLAYDATE (though its mostly graffiti)",
+      "style": {
+        "text-align": "center",
+        "margin-bottom": 20
+      }
+    },
+    {
+      "type": "button",
+      "label": "Art Folder 1",
+      "action": "https://placholder.com/"
+    }
+  ]
+}
